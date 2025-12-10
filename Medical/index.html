@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="shortcut icon" href="image/pills_18675845.png" type="image/x-icon">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+
+
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <title>شركة الكنز الطبية</title>
+</head>
+<body id="body">
+
+<section id="hero">
+
+ <header class="header" id="header">
+         <nav class="nav container">
+            <a id="logo_change" href="index.html" class="nav__logo">الكنز الطبية</a>
+
+            <div class="nav__menu" id="nav-menu">
+               <ul class="nav__list">
+                  <li class="nav__item">
+                     <a id="changecolor" href="#" class="nav__link">
+                        <i class="ri-arrow-right-up-line"></i>
+                        <span id="nav_1">الرئيسية</span>
+                     </a>
+                  </li>
+
+                  <li class="nav__item">
+                     <a id="changecolor2" href="#ourstory" class="nav__link">
+                        <i class="ri-arrow-right-up-line"></i>
+                        <span id="nav_2">تعريف عنا</span>
+                     </a>
+                  </li>
+
+                  <li class="nav__item">
+                     <a id="changecolor3" href="#products" class="nav__link">
+                        <i class="ri-arrow-right-up-line"></i>
+                        <span id="nav_3">منتجاتنا</span>
+                     </a>
+                  </li>
+
+                  <li class="nav__item">
+                     <a id="changecolor4" href="#our_services" class="nav__link">
+                        <i class="ri-arrow-right-up-line"></i>
+                        <span id="nav_4">خدماتنا</span>
+                     </a>
+                  </li>
+
+                  <li class="nav__item">
+                     <a id="changecolor5" target="_blank" href="contact.html" class="nav__link">
+                        <i class="ri-arrow-right-up-line"></i>
+                        <span id="nav_5">قسم الاستعلامات</span>
+                     </a>
+                  </li>
+
+
+                   <li class="nav__item">
+                     <a id="changecolor6" href="#why_choose_us" class="nav__link">
+                        <i class="ri-arrow-right-up-line"></i>
+                        <span id="nav_6">تواصل معنا</span>
+                     </a>
+                  </li>
+
+                  <select name="" id="language-selector">
+                    
+                    <option value="ar">العربية</option>
+                    <option value="en">English</option>
+
+                  </select>
+
+
+<div class="function">
+<button id="darkmode_Btn" class="darkmode" onclick="ToggleDarkMode()">الوضع الليلي</button>
+</div>
+
+
+
+               </ul>
+
+               <!-- Close button -->
+               <div class="nav__close" id="nav-close">
+                  <i class="fa-solid fa-xmark"></i>
+               </div>
+
+               <div class="nav__social">
+                  <a href="https://www.instagram.com/" target="_blank" class="nav__social-link">
+                     <i class="ri-instagram-line"></i>
+                  </a>
+
+                  <a href="https://github.com/" target="_blank" class="nav__social-link">
+                     <i class="ri-github-line"></i>
+                  </a>
+
+                  <a href="https://dribbble.com/" target="_blank" class="nav__social-link">
+                     <i class="ri-dribbble-line"></i>
+                  </a>
+
+                  <a href="https://www.linkedin.com/" target="_blank" class="nav__social-link">
+                     <i class="ri-linkedin-box-line"></i>
+                  </a>
+               </div>
+            </div>
+
+
+
+            <!-- Toggle button -->
+            <div class="nav__toggle" id="nav-toggle">
+               <i class="fa-solid fa-bars"></i>
+            </div>
+         </nav>
+
+      </header>
+
+<div class="hero-content">
+
+<div class="hero-text">
+    <h1 id="changecolor7">شركة الكنز الطبية الاستيراد الادوية</h1>
+    <p id="changecolor8">شركة متخصصة في استيراد وتوريد الأدوية والمستلزمات الطبية من الشركات والمصانع العالمية المعتمدة، </p>
+
+<div class="hero-text-btns">
+
+<a id="who_us_Btn" href="#ourstory">من نحن <i class="fa-solid fa-question"></i></a>
+<a id="reservenow_Btn" href="reservenow.html">احجز الان <i class="fa-solid fa-ticket"></i></a>
+
+</div>
+
+</div>
+
+<div class="hero-img">
+    <img src="image/main photo medical.jpg" alt="">
+</div>
+
+
+</div>
+
+
+
+
+</section>
+
+
+<div class="nav-appointment-search-container">
+
+    <h3 id="search_text">ابحث عن الادوية هنا</h3>
+
+<div class="appiontment-search">
+
+<div class="appo-search-box">
+<i class="fa-solid fa-magnifying-glass"></i>
+<input placeholder="ابحث عن الدواء" type="text" name="" id="search_bar">
+</div>
+
+
+<div class="appo-search-box">
+<i class="fa-solid fa-location-dot"></i>
+<input placeholder="ضع عنوانك" type="text" name="" id="">
+</div>
+
+<button>
+    <i class="fa-solid fa-magnifying-glass"></i>
+</button>
+
+
+
+
+
+
+
+
+</div>
+
+</div>
+
+<section id="what_we_provide" class="what-we-provide">
+
+<div class="w-info-box w-info-box1">
+
+
+
+
+
+    <div class="w-info-icon">
+        <i class="fa-solid fa-capsules"></i>
+    </div>
+
+<div class="w-info-text">
+    <strong id="changecolor9">خدمات لوجيستية</strong>
+    <p id="changecolor10">لدينا بنية تحتية حديثة ومتكاملة للتخزين توفر خدمة التشغيل اللوجستي، وتتوافق مع المعايير الصارمة لصناعة الأدوية.</p>
+</div>
+
+
+</div>
+
+
+
+
+<div class="w-info-box w-info-box2">
+
+
+
+
+
+    <div class="w-info-icon">
+        <i class="fa-regular fa-comment"></i>
+    </div>
+
+<div class="w-info-text">
+    <strong id="changecolor11">توزيع</strong>
+    <p id="changecolor12">نحن نضمن لعملائنا خدمة عالية الجودة وسريعة وفعالة في توزيع الأدوية والمنتجات الصحية إلى أي مكان في العالم.</p>
+</div>
+
+
+</div>
+
+
+
+
+<div class="w-info-box w-info-box3">
+
+
+
+
+
+    <div class="w-info-icon">
+       <i class="fa-solid fa-square-poll-vertical"></i>
+    </div>
+
+<div class="w-info-text">
+    <strong id="changecolor13">الاستشارات</strong>
+    <p id="changecolor14">لدينا فريق متعدد التخصصات ومؤهل، يقدم خدمة استشارية تجيب على الأسئلة التقنية والعلمية والتنظيمية والتجارية الأكثر أهمية.</p>
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section id="our_story">
+
+
+
+<div class="our-story-img">
+
+<img src="image/8678.jpg" alt="">
+
+</div>
+
+
+<div id="ourstory" class="our-story-text">
+
+<h2 id="who_us">من نحن ؟</h2>
+<p id="who_us_p">نحن شركة متخصصة في استيراد وتوزيع الأدوية والمستلزمات الطبية، نسعى من خلالها إلى دعم القطاع الصحي من خلال توفير منتجات دوائية عالية الجودة من أبرز الشركات العالمية المعتمدة. نلتزم في عملنا بتطبيق أعلى المعايير الصحية والقوانين المنظمة لتداول الدواء، ونحرص على تقديم حلول دوائية موثوقة تلبي احتياجات المستشفيات، العيادات، الصيدليات، والمراكز الصحية.
+نعمل بروح مهنية وبشفافية عالية لضمان وصول الأدوية بأمان وفعالية إلى السوق المحلي، ونؤمن بأن رسالتنا تكمن في الإسهام بتعزيز مستوى الرعاية الصحية وتوفير خيارات علاجية آمنة وموثوقة لكل مريض</p>
+
+
+
+<div class="story-number-container">
+
+<div class="story-number-box s-n-box1">
+
+<strong>500+</strong>
+<span id="box1">عملاء</span>
+
+</div>
+
+
+<div class="story-number-box s-n-box2">
+
+<strong>300+</strong>
+<span id="box2">منتج</span>
+
+</div>
+
+
+
+<div class="story-number-box s-n-box3">
+
+<strong>100+</strong>
+<span id="box3">خبراء اطباء</span>
+
+</div>
+
+
+<div class="story-number-box s-n-box4">
+
+<strong>99+</strong>
+<span id="box4">ماركة عالمية</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+</section>
+
+
+
+<section id="our_services">
+
+
+<div class="services-heading">
+
+
+    <div class="services-heading-text">
+        <strong id="services">خدماتنا</strong>
+        <h2 id="services_p">جودة خدمات عالية لك</h2>
+    </div>
+<div class="services-slider-btns">
+
+    <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+</div>
+
+</div>
+
+
+<div id="services_box_container2" class="services-box-container">
+
+
+
+ <div class="swiper mySwiper">
+
+    <div class="swiper-wrapper">
+
+
+      <div class="swiper-slide">
+
+        <div class="service-box s-box1">
+
+<i class="fa-solid fa-capsules"></i>
+<strong id="box1_services_title"> استيراد الأدوية والمستحضرات الطبية</strong>
+<p id="box1_services_title_p">نعمل على استيراد مجموعة واسعة من الأدوية عالية الجودة من أبرز الشركات العالمية المرخّصة. نحرص على التأكد من مطابقة كل شحنة لمعايير السلامة والفعالية، مع الالتزام بجميع اللوائح والقوانين المحلية لضمان توفير منتجات دوائية موثوقة تلبي احتياجات ذوي الاختصاص في القطاع الصحي.</p>
+
+
+</div>
+
+        
+      </div>
+
+
+        <div class="swiper-slide">
+
+        <div class="service-box s-box1">
+
+<i class="fa-solid fa-box"></i>
+<strong id="box2_services_title">توريد المستلزمات والمعدات الطبية </strong>
+<p id="box2_services_title_p">نوفّر حلول توريد شاملة للمستلزمات والمعدات الطبية بمختلف أنواعها، بدءًا من الأدوات الاستهلاكية وصولًا إلى الأجهزة الطبية المتقدمة. نركز على انتقاء منتجات معتمدة وموثوقة لضمان دعم المستشفيات، العيادات، والصيدليات بأفضل الخيارات المتاحة من حيث الجودة والاعتمادية.
+</p>
+
+
+
+</div>
+
+        
+      </div>
+
+
+        <div class="swiper-slide">
+
+        <div class="service-box s-box1">
+
+<i class="fa-solid fa-truck"></i>
+<strong id="box3_services_title">التخزين والنقل الدوائي الآمن</strong>
+<p id="box3_services_title_p">نُدير عمليات التخزين والنقل باستخدام نظم مراقبة دقيقة تضمن الحفاظ على درجات الحرارة والظروف المناسبة لكل صنف دوائي. تعتمد الشركة على أساليب لوجستية آمنة واحترافية تضمن وصول الدواء إلى العملاء بأعلى مستويات الجودة ودون أي تأثير على فعاليته.</p>
+
+
+
+</div>
+
+        
+      </div>
+
+
+        <div class="swiper-slide">
+
+        <div class="service-box s-box1">
+
+<i class="fa-solid fa-briefcase-medical"></i>
+<strong id="box4_services_title">الدعم الفني والاستشارات الدوائية</strong>
+<p id="box4_services_title_p">يقدّم فريقنا المتخصص خدمات استشارية مهنية للجهات الصحية حول اختيار المنتجات المناسبة وطرق الاستخدام الأمثل. كما نوفر دعماً فنياً مستمراً لضمان توفير حلول دوائية فعّالة تسهم في تحسين أداء المنشآت الصحية وتلبية احتياجات المرضى.</p>
+
+
+
+</div>
+
+        
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<span id="services_link" class="service-help-btn">اتصل بنا اذا اي مشكلة عبر  </span><a id="whatsapp" target="_blank" href="https://api.whatsapp.com/send/?phone=%2B218912146451&text&type=phone_number&app_absent=0&wame_ctl=1">whatsapp</a>
+
+</section>
+
+
+
+
+<section id="our_services">
+
+
+<div class="services-heading">
+
+
+    <div class="services-heading-text">
+        <strong id="products">المنتجات الحصرية</strong>
+        <h2 id="Product_title">افضل الادوية لهذه السنة</h2>
+    </div>
+<div class="services-slider-btns">
+<div id="scroll_left">انتقل الى اليسار</div>
+    <div class="swiper-button-prev"></div>
+
+</div>
+
+</div>
+
+
+<div id="services_box_container" class="services-box-container">
+
+
+
+ <div class="swiper mySwiper">
+
+    <div class="swiper-wrapper">
+
+
+      <div class="swiper-slide">
+
+        <div class="service-box s-box1">
+
+<img src="image/Ferroton.jpg" alt="">
+
+<strong id="med1">فيروترون</strong>
+<p id="med1_p">زيادة ملحوظة في استجابة الهيموغلوبين
+• مكمل غذائي آمن، لطيف، سهل التحمل وفعال
+• التركيبة الهيماتينية الوحيدة غير المسببة للإمساك </p>
+
+<strong id="med1_p_info">للبالغين الذين يعانون من نقص الحديد</strong>
+
+<a id="med1_call" href="tel:+218912146451">اتصل بنا</a>
+
+</div>
+
+        
+      </div>
+
+
+
+            <div class="swiper-slide">
+
+        <div class="service-box s-box1">
+
+<img src="image/Ferroton forte.jpg" alt="">
+
+<strong id="med2">فيروترون فورتي</strong>
+<p id="med2_p">شكلٌ فائق القوة من الحديد المخلبي بالأحماض الأمينية
+• زيادة ملحوظة في استجابة الهيموغلوبين
+• يدعم التكوين الطبيعي للهيموغلوبين
+• يساهم في نمو الجنين الطبيعي وصحة الجهاز المناعي </p>
+
+<strong id="med2_p_info">للبالغين الذين يعانون من نقص الحديد</strong>
+
+<a id="med2_call" href="tel:+218912146451">اتصل بنا</a>
+
+</div>
+
+        
+      </div>
+
+
+
+
+
+            <div class="swiper-slide">
+
+        <div class="service-box s-box1">
+
+<img src="image/Ferroton children.jpg" alt="">
+
+<strong id="med3">فيروترون اطفال</strong>
+<p id="med3_p">تركيبة هيماتينية لا تسبب الإمساك
+• تُساهم في تعزيز القدرات الإدراكية الطبيعية
+• تُعزز نمو الجهاز المناعي
+• تُعزز النمو الطبيعي وتزيد الشهية
+• شكل الكيس يسمح بقياسات دقيقة وجرعات مُناسبة.
+• نكهة فراولة مُنعشة، مُحببة لدى الأطفال </p>
+
+<strong id="med3_p_info">للأطفال الذين يعانون من حالات نقص الحديد</strong>
+
+<a id="med3_call" href="tel:+218912146451">اتصل بنا</a>
+
+</div>
+
+        
+      </div>
+
+
+
+
+            <div class="swiper-slide">
+
+        <div class="service-box s-box1">
+
+<img src="image/calcitron children.jpg" alt="">
+
+<strong id="med4">الكالسيترون</strong>
+<p id="med4_p">عناصر غذائية أساسية لدعم صحة العظام
+• تقليل مخاطر الإصابة بهشاشة العظام في مراحل لاحقة من العمر
+• الوقاية من تقلصات العضلات
+• مكملات غذائية آمنة، لطيفة، سهلة التحمل، وفعالة </p>
+
+
+<strong id="med4_p_info">للبالغين الذين يعانون من نقص الكالسيوم</strong>
+
+<a id="med4_call" href="tel:+218912146451">اتصل بنا</a>
+
+</div>
+
+        
+      </div>
+
+
+
+
+
+            <div class="swiper-slide">
+
+        <div class="service-box s-box1">
+
+<img src="image/calcitron children.jpg" alt="">
+
+<strong id="med5">كالسيترون للأطفال</strong>
+<p id="med5_p">• مجموعة واسعة من المعادن والفيتامينات المخلبية اللازمة لبناء عظام صحية.
+• تزيد تقنية الاستخلاب من التوافر الحيوي للمعادن بنسبة تصل إلى (95%)، مع تقليل الآثار الجانبية غير المريحة.
+• يمنع الاستخلاب تفاعل المعادن في موقع الامتصاص المعوي.
+• يسمح شكل الكيس بقياسات دقيقة وجرعات مريحة.
+• تأثير لطيف </p>
+
+
+<strong id="med5_p_info">للأطفال الذين يعانون من حالات نقص الحديد</strong>
+
+<a id="med5_call" href="tel:+218912146451">اتصل بنا</a>
+
+</div>
+
+        
+      </div>
+
+
+
+
+            <div class="swiper-slide">
+
+        <div class="service-box s-box1">
+
+<img src="image/Octatron.jpg" alt="">
+
+<strong id="med6">اوكتاترون</strong>
+<p id="med6_p">أوكتاترون مزيج فريد من معادن مضادات الأكسدة الأساسية بأعلى مستويات التوافر الحيوي، جاهز للامتصاص.
+
+• يحمي أوكتاترون أغشية الخلايا، ويقلل من تكوّن الجذور الحرة.
+
+• يحتوي أوكتاترون على الفيتامينات المضادة للأكسدة، بيتا كاروتين، وفيتامين ج، وفيتامين هـ. </p>
+
+<strong id="med6_p_info">للبالغين الذين يبحثون عن أعضاء حيوية حماية من أضرار الجذور الحرة</strong>
+
+<a id="med6_call" href="tel:+218912146451">اتصل بنا</a>
+
+</div>
+
+        
+      </div>
+
+
+      <div class="swiper-slide">
+
+        <div class="service-box s-box1">
+
+<img src="image/Vitatron.jpg" alt="">
+
+<strong id="med7">فيتاترون</strong>
+<p id="med7_p">تركيبة فريدة من نوعها متعددة الأحماض الأمينية متعددة المعادن مع الفيتامينات المتعددة </p>
+
+
+<strong id="med7_p_info">للبالغين الذين يسعون إلى تحقيق أداءٍ عالٍ</strong>
+<div>
+    
+</div>
+<a id="med7_call" class="more-products-btn" href="tel:+218912146451">اتصل بنا</a>
+
+</div>
+
+        
+      </div>
+
+
+
+
+            <div class="swiper-slide">
+
+        <div class="service-box s-box1">
+
+<img src="image/Chromitron.jpg" alt="">
+
+<strong id="med8">كروميترون</strong>
+<p id="med8_p">يُعزز عمل الأنسولين.
+• يُحسّن مستوى الدهون ومستوى السكر في الدم.
+• يُحسّن تكوين الجسم (إنقاص الوزن) </p>
+
+<strong id="med8_p_info">للبالغين الذين يعانون من متلازمة التمثيل الغذائي ومتلازمة تكيس المبايض</strong>
+
+<a id="med8_call" href="tel:+218912146451">اتصل بنا</a>
+
+</div>
+
+        
+      </div>
+
+
+
+
+
+
+
+    
+
+    </div>
+  </div>
+
+</div>
+
+<a id="Products_btn" target="_blank" class="more-products" href="Products.html">المزيد من المنتجات</a>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+<section id="why_choose_us">
+
+<div class="why-choose-us-left">
+<h3 id="why_choose_title">لماذا تختارنا ؟</h3>
+
+<div class="why-choose-us-box-container">
+
+
+
+<div class="why-choose-us-box">
+
+<i class="fa-solid fa-check"></i>
+
+<div class="why-choose-us-text">
+    <strong id="why_box1">التزام بالمعايير والجودة</strong>
+    <p id="why_box1_p">نستورد منتجات طبية معتمدة عالميًا ونضمن مطابقتها لمعايير السلامة والجودة.</p>
+</div>
+
+</div>
+
+
+
+
+
+<div class="why-choose-us-box">
+
+<i class="fa-solid fa-check"></i>
+
+<div class="why-choose-us-text">
+    <strong id="why_box2">موثوقية وسرعة في التوريد</strong>
+    <p id="why_box2_p">نوفّر توريدًا منتظمًا وسريعًا يضمن وصول المنتجات دون تأخير أو انقطاع.</p>
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="why-choose-us-box">
+
+<i class="fa-solid fa-check"></i>
+
+<div class="why-choose-us-text">
+    <strong id="why_box3">خبرة ودعم متخصص</strong>
+    <p id="why_box3_p">فريق محترف يقدّم استشارات ودعمًا فنيًا لضمان أفضل الحلول للعملاء.</p>
+</div>
+
+</div>
+
+
+</div>
+
+<a id="reserve_Btn" class="why-choose-us-btn" href="reservenow.html">احجز موعد</a>
+
+
+</div>
+
+
+
+
+<div class="why-choose-us-right">
+
+<h3 id="contact_title">تواصل معنا</h3>
+<p id="contact_p">يسعدنا استقبال استفساراتكم وطلباتكم على مدار الساعة. فريق خدمة العملاء جاهز لتقديم الدعم وتزويدكم بكل المعلومات التي تحتاجونها حول الأدوية والمستلزمات والخدمات التي نوفرها.</p>
+
+
+<div class="w-right-contact-container">
+
+<div class="w-right-contact-box">
+
+<i class="fa-solid fa-phone"></i>
+
+<div class="w-right-contact-box-text">
+
+<span id="call_us">اتصل بنا الان :</span>
+
+<a href="tel:+218912146451">0912146451</a>
+
+</div>
+
+</div>
+
+
+<div class="w-right-contact-box">
+
+<i class="fa-solid fa-envelope-open-text"></i>
+
+<div class="w-right-contact-box-text">
+
+<span id="email_us">البريد الالكتروني :</span>
+
+<a href="mailto:alkanzmed@alkanzmedical.com">alkanzmed@alkanzmedical.com</a>
+
+</div>
+
+</div>
+
+
+
+
+<div class="w-right-contact-box">
+
+<i class="fa-solid fa-map-location"></i>
+
+<div class="w-right-contact-box-text">
+
+<span id="our_location">موقعنا ومقرنا :</span>
+
+<a id="location_map" href="#">ليبيا - طرابلس - طرابلس</a>
+
+</div>
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+</section>
+
+
+
+
+<section class="container-box">
+
+<div class="contact-box">
+
+<h2 id="appointment_title">احجز موعد الان</h2>
+
+<form action="https://formspree.io/f/xdkqdbqp" method="post">
+
+<input required placeholder="الاسم الاول" type="text" name="" id="">
+<input required placeholder="اللقب" type="text" name="" id="">
+
+<input required placeholder="البريد الالكتروني" type="email" name="" id="">
+
+<input required class="input-report" placeholder="موضوع" type="text">
+
+<button id="send_btn" type="submit">ارسال</button>
+
+</form>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer>
+    
+    <div class="footer_container">
+
+<div class="footer-company-box">
+
+<a id="footer_title" class="logo" href="">شركة الكنز الطبية</a>
+
+    <p id="footer_p">
+نحرص على الرد بسرعة وتوفير أفضل تجربة تواصل لعملائنا وشركائنا. </p>
+
+<div class="footer-social">
+
+<a href="mailto:alkanzmed@alkanzmedical.com"><i class="fa-solid fa-envelope"></i></a>
+<a href="https://api.whatsapp.com/send/?phone=%2B218912146451&text&type=phone_number&app_absent=0&wame_ctl=1"><i class="fa-brands fa-whatsapp"></i></a>
+
+</div>
+
+</div>
+
+<div class="footer-link-box">
+
+<strong id="navigation_title">روابط</strong>
+
+<ul>
+    
+                          <li><a id="changecolor15" href="index.html">الرئيسية</a></li>
+                    <li><a id="changecolor16" href="#ourstory">تعريف عنا</a></li>
+                   <li><a id="changecolor17" href="#products">منتجاتنا</a></li>
+               <li><a id="changecolor18" href="#our-services">خدماتنا</a></li>
+             <li><a target="_blank" id="changecolor19" href="contact.html">قسم الاستعلامات</a></li>
+                      <li><a id="changecolor20" href="#why-choose-us">تواصل معنا</a></li>
+
+
+
+
+
+</ul>
+
+</div>
+
+
+
+
+
+    </div>
+
+
+<div class="footer-bottom">
+
+<span id="changecolor27">جميع الحقوق محفوظة عند شركة الكنز الطبية 2025@</span>
+
+</div>
+
+
+</footer>
+
+
+
+
+
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
